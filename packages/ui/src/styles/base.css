@@ -1,0 +1,34 @@
+@layer base {
+  html { font-family: var(--font-sans); background: var(--color-bg-canvas); color: var(--color-text-primary); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-size: var(--text-body); line-height: var(--text-body--line-height); }
+  :focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+  ::selection { background: var(--color-bg-selected); }
+  [hidden] { display: none !important; }
+}
+/* Движение — design-system §6.5. Интерфейсная анимация ≤ 280 ms, только transform/opacity. */
+:root {
+  --duration-instant: 0ms; --duration-fast: 120ms; --duration-base: 200ms; --duration-slow: 280ms;
+  --duration-highlight: 1500ms; --duration-saved-flash: 2000ms; --duration-skeleton-delay: 150ms;
+}
+@keyframes tisi-fade-in { from { opacity: 0 } to { opacity: 1 } }
+@keyframes tisi-rise-in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+@keyframes tisi-highlight { from { background-color: var(--color-bg-selected) } to { background-color: transparent } }
+@keyframes tisi-progress { 0% { transform: translateX(-100%) scaleX(0.3) } 50% { transform: translateX(10%) scaleX(0.6) } 100% { transform: translateX(110%) scaleX(0.3) } }
+/* Переход страниц (RouterView). */
+.page-enter-active { transition: opacity var(--duration-base) var(--ease-enter), transform var(--duration-base) var(--ease-enter); }
+.page-leave-active { transition: opacity calc(var(--duration-fast) * 0.75) var(--ease-exit); }
+.page-enter-from { opacity: 0; transform: translateY(6px); }
+.page-leave-to { opacity: 0; }
+/* Смена вкладок внутри экрана. */
+.tab-enter-active { transition: opacity var(--duration-base) var(--ease-enter); }
+.tab-leave-active { transition: opacity calc(var(--duration-fast) * 0.75) var(--ease-exit); }
+.tab-enter-from, .tab-leave-to { opacity: 0; }
+/* Скелетон появляется через 150 ms (frontend-architecture §14.2) — быстрые ответы не мигают. */
+.skeleton-delay { animation: tisi-fade-in var(--duration-fast) var(--ease-enter) var(--duration-skeleton-delay) both; }
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-fast: 0ms; --duration-base: 0ms; --duration-slow: 0ms; --duration-highlight: 0ms; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :focus-visible { outline: 2px solid CanvasText; }
+}

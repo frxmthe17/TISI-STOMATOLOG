@@ -1,0 +1,52 @@
+{
+  "name": "@tisi/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit -p tsconfig.app.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.app.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@date-fns/tz": "^1.5.0",
+    "@formkit/auto-animate": "^0.11.0",
+    "@fullcalendar/core": "6.1.22",
+    "@fullcalendar/interaction": "6.1.22",
+    "@fullcalendar/resource": "6.1.22",
+    "@fullcalendar/resource-timegrid": "6.1.22",
+    "@fullcalendar/timegrid": "6.1.22",
+    "@fullcalendar/vue3": "6.1.22",
+    "@tanstack/vue-query": "^5.108.5",
+    "@tisi/contracts": "workspace:*",
+    "@tisi/ui": "workspace:*",
+    "@vueuse/core": "^15.1.0",
+    "big.js": "^7.0.1",
+    "date-fns": "^4.4.0",
+    "lucide-vue-next": "^1.0.0",
+    "pinia": "^4.1.0",
+    "primevue": "4.5.5",
+    "vue": "^3.5.47",
+    "vue-i18n": "^11.4.25",
+    "vue-router": "^5.6.1",
+    "vue-sonner": "^2.0.9",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tisi/config": "workspace:*",
+    "@types/big.js": "^7.0.0",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "msw": "2.9.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+/* design-system §3.4, §3.5, §6.3 — тёмная тема (бета до аудита контраста A2) */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg-canvas: #0E1317; --color-bg-surface: #151B20; --color-bg-raised: #1C2329; --color-bg-subtle: #1C2329;
+  --color-bg-muted: #242D34; --color-bg-selected: #12302E; --color-bg-inverse: #E9EEF2; --color-bg-scrim: rgb(0 0 0 / 0.60);
+  --color-text-primary: #E9EEF2; --color-text-secondary: #AEB9C3; --color-text-muted: #8A97A3; --color-text-disabled: #66737F;
+  --color-text-link: #72C4BB; --color-text-inverse: #151B20; --color-text-on-accent: #FFFFFF;
+  --color-text-danger: #FF9B93; --color-text-success: #7FD49A; --color-text-warning: #F5C25B;
+  --color-icon-default: #AEB9C3;
+  --color-border-subtle: #242D34; --color-border-default: #2F3A42; --color-border-input: #66737F;
+  --color-border-selected: #72C4BB; --color-border-danger: #FF9B93; --color-focus-ring: #72C4BB;
+  --color-action-primary-bg: #12736C; --color-action-primary-bg-hover: #0F5E59; --color-action-primary-bg-active: #0E4B47;
+  --color-action-secondary-bg: #1C2329; --color-action-secondary-bg-hover: #242D34;
+  --color-action-ghost-fg: #72C4BB; --color-action-ghost-hover-bg: #12302E;
+  --color-action-danger-bg: #C62D24; --color-action-danger-bg-hover: #A3241D;
+
+  --status-neutral-bg: #242D34; --status-neutral-fg: #AEB9C3; --status-neutral-stripe: transparent;
+  --status-info-bg: #152A45;    --status-info-fg: #8DB9F5;    --status-info-stripe: #8DB9F5;
+  --status-warning-bg: #362812; --status-warning-fg: #F5C25B; --status-warning-stripe: #F5C25B;
+  --status-accent-bg: #2A2145;  --status-accent-fg: #C1AEF5;  --status-accent-stripe: #C1AEF5;
+  --status-success-bg: #15301F; --status-success-fg: #7FD49A; --status-success-stripe: #7FD49A;
+  --status-danger-bg: #3A1A19;  --status-danger-fg: #FF9B93;  --status-danger-stripe: #FF9B93;
+  --status-muted-bg: #242D34;   --status-muted-fg: #8A97A3;   --status-muted-stripe: #AEB9C3;
+
+  --elev-xs: 0 1px 2px rgb(0 0 0 / 0.40);
+  --elev-sm: 0 1px 3px rgb(0 0 0 / 0.50);
+  --elev-md: 0 4px 12px rgb(0 0 0 / 0.55);
+  --elev-lg: 0 12px 32px rgb(0 0 0 / 0.60);
+  --elev-drag: 0 16px 40px rgb(0 0 0 / 0.70);
+
+  /* Зубная формула — PRD 03 §1.4.3; на тёмном фоне контраст ≥ 3:1 */
+  --chart-pathology: #FF8A3D; --chart-restoration: #4DA8E8; --chart-prosthetic: #F5B83D; --chart-endo: #E39BC4;
+  --chart-surgical: #3CC59A; --chart-missing: #9AA4AE; --chart-other: #7CC8F0;
+  --chart-enamel: #E8EDF1; --chart-root: #8A8F96; --chart-line: #5C6670;
+}

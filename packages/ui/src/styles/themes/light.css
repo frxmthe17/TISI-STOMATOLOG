@@ -1,0 +1,35 @@
+/* design-system §3.3, §3.5, §6.3 — светлая тема */
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --color-bg-canvas: #F8FAFB; --color-bg-surface: #FFFFFF; --color-bg-raised: #FFFFFF; --color-bg-subtle: #F1F4F6;
+  --color-bg-muted: #E4E9ED; --color-bg-selected: #EEF8F7; --color-bg-inverse: #151B20; --color-bg-scrim: rgb(12 17 21 / 0.48);
+  --color-text-primary: #151B20; --color-text-secondary: #4B5763; --color-text-muted: #64717E; --color-text-disabled: #7A8794;
+  --color-text-link: #0F5E59; --color-text-inverse: #E9EEF2; --color-text-on-accent: #FFFFFF;
+  --color-text-danger: #A3241D; --color-text-success: #186433; --color-text-warning: #8F5A00;
+  --color-icon-default: #4B5763;
+  --color-border-subtle: #E4E9ED; --color-border-default: #CDD5DC; --color-border-input: #7A8794;
+  --color-border-selected: #12736C; --color-border-danger: #C62D24; --color-focus-ring: #12736C;
+  --color-action-primary-bg: #12736C; --color-action-primary-bg-hover: #0F5E59; --color-action-primary-bg-active: #0E4B47;
+  --color-action-secondary-bg: #FFFFFF; --color-action-secondary-bg-hover: #F1F4F6;
+  --color-action-ghost-fg: #0F5E59; --color-action-ghost-hover-bg: #EEF8F7;
+  --color-action-danger-bg: #C62D24; --color-action-danger-bg-hover: #A3241D;
+
+  --status-neutral-bg: #F1F4F6; --status-neutral-fg: #36414B; --status-neutral-stripe: transparent;
+  --status-info-bg: #EFF5FD;    --status-info-fg: #174FA1;    --status-info-stripe: #174FA1;
+  --status-warning-bg: #FFF8E6; --status-warning-fg: #6E4400; --status-warning-stripe: #8F5A00;
+  --status-accent-bg: #F4F1FD;  --status-accent-fg: #563599;  --status-accent-stripe: #563599;
+  --status-success-bg: #EFF8F1; --status-success-fg: #186433; --status-success-stripe: #186433;
+  --status-danger-bg: #FEF2F2;  --status-danger-fg: #A3241D;  --status-danger-stripe: #A3241D;
+  --status-muted-bg: #F1F4F6;   --status-muted-fg: #64717E;   --status-muted-stripe: #4B5763;
+
+  --elev-xs: 0 1px 2px rgb(21 27 32 / 0.06);
+  --elev-sm: 0 1px 3px rgb(21 27 32 / 0.08), 0 1px 2px rgb(21 27 32 / 0.04);
+  --elev-md: 0 4px 12px rgb(21 27 32 / 0.10), 0 2px 4px rgb(21 27 32 / 0.06);
+  --elev-lg: 0 12px 32px rgb(21 27 32 / 0.14), 0 4px 8px rgb(21 27 32 / 0.06);
+  --elev-drag: 0 16px 40px rgb(21 27 32 / 0.20);
+
+  /* Зубная формула — PRD 03 §1.4.3 (Okabe–Ito) */
+  --chart-pathology: #D55E00; --chart-restoration: #0072B2; --chart-prosthetic: #E69F00; --chart-endo: #CC79A7;
+  --chart-surgical: #009E73; --chart-missing: #6B7280; --chart-other: #56B4E9;
+  --chart-enamel: #FFFFFF; --chart-root: #F2EFE8; --chart-line: #A3AEB8;
+}

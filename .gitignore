@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.local
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+.DS_Store
+
+# Не публикуем: профиль браузера (cookie/сессии) и сырые выгрузки чужого сервиса
+tools/browser/profile/
+research/odontoflow-api/
+research/odontoflow-screens/

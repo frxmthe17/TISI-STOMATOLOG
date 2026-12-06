@@ -1,0 +1,16 @@
+/* design-system §5.4 — плотность и режим планшета */
+:root, [data-density="comfortable"] {
+  --control-h: 40px; --control-h-sm: 32px; --control-h-lg: 48px; --row-h: 48px;
+  --cal-slot-15: 24px; --tooth-cell: 48px; --icon-size: 20px;
+  --space-page-x: 24px; --space-panel: 24px;
+}
+[data-density="compact"] {
+  --control-h: 32px; --control-h-sm: 28px; --control-h-lg: 40px; --row-h: 36px;
+  --cal-slot-15: 18px; --tooth-cell: 40px; --icon-size: 16px; --space-panel: 16px;
+}
+[data-tablet="on"] {
+  --control-h: 48px; --control-h-sm: 44px; --control-h-lg: 56px; --row-h: 52px;
+  --cal-slot-15: 32px; --tooth-cell: 56px; --icon-size: 24px;
+}
+@media (max-width: 79.99rem) { :root { --space-page-x: 16px; } }
+@media (max-width: 47.99rem) { :root { --space-page-x: 12px; } }

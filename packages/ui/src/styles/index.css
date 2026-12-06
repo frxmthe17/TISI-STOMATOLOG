@@ -1,0 +1,9 @@
+/* @tisi/ui — входная точка стилей (design-system §13.1).
+   ВРЕМЕННО: themes/*.css пишутся вручную по design-system §3.3–3.5, §6;
+   генерация из tokens.json (scripts/build-tokens.ts) — задача нулевого спринта. */
+@import "@fontsource-variable/inter/wght.css";
+@import "./theme.css";
+@import "./themes/light.css";
+@import "./themes/dark.css";
+@import "./density.css";
+@import "./base.css";

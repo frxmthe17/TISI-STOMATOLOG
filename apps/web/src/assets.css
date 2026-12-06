@@ -1,0 +1,12 @@
+@import "@tisi/ui/styles.css";
+@source "./";
+
+/* Печать (DENT-015): на время печати виден только печатный лист; остальное приложение скрыто. */
+.tisi-print { display: none; }
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  html, body { background: #fff !important; }
+  body.tisi-printing > :not(.tisi-print):not(.tisi-print-keep) { display: none !important; }
+  body.tisi-printing .tisi-print { display: block; color: #000; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .tisi-print .avoid-break { break-inside: avoid; }
+}

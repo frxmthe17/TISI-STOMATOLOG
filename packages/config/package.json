@@ -1,0 +1,7 @@
+{
+  "name": "@tisi/config",
+  "version": "0.0.0",
+  "private": true,
+  "files": ["tsconfig.base.json", "browserslist"],
+  "browserslist": ["chrome >= 111", "edge >= 111", "and_chr >= 111", "safari >= 16.4", "ios_saf >= 16.4", "firefox >= 128"]
+}
